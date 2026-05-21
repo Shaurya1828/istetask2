@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Secured Profile Registry</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h2>Secured Profile Registry</h2>
+
+        <div class="form-container">
+            <form id="profileForm">
+                <div class="form-group">
+                    <label for="name">Name</label>
+                    <input type="text" id="name" required placeholder="John Doe">
+                </div>
+                <div class="form-group">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" required placeholder="john@example.com">
+                </div>
+                <div class="form-group">
+                    <label for="password">Password</label>
+                    <input type="password" id="password" required placeholder="••••••••">
+                </div>
+                <div class="form-group">
+                    <label for="age">Age</label>
+                    <input type="number" id="age" required placeholder="21" min="1">
+                </div>
+                <button type="submit" class="btn-submit" id="submitBtn">Save Data</button>
+            </form>
+        </div>
+
+        <div class="list-container">
+            <h3 style="margin-bottom: 15px; font-weight: 500;">Saved Profiles</h3>
+            <div id="profileList"></div>
+        </div>
+    </div>
+
+    <div class="modal-overlay" id="passwordModal">
+        <div class="modal-box">
+            <h3>Please enter the password for this account.</h3>
+            <input type="password" id="gatePassword" placeholder="Enter password">
+            <div class="modal-actions">
+                <button class="btn-cancel" id="cancelGateBtn">Cancel</button>
+                <button class="btn-confirm" id="confirmGateBtn">Confirm</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
